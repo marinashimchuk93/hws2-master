@@ -1,23 +1,26 @@
 [data-theme='1'] {
-    --color: #000000;
-    --background: #FFFFFF;
+  --color: #000000;
+  --background: #FFFFFF;
 }
 
 [data-theme='2'] {
-    --color: #000000;
-    --background: #DDEEFF;
+  --color: #000000;
+  --background: #DDEEFF;
 }
 
 [data-theme='3'] {
-    --color: #FFFFFF;
-    --background: #212A34;
+  --color: #FFFFFF;
+  --background: #212A34;
 }
 
 html {
-    background-color: var(--background);
-    color: var(--color);
+  background-color: var(--background);
+  color: var(--color);
 }
 
 .select {
-
+  border: 1px solid #323232;
+  border-radius: 2px;
+  width: 171px;
+  padding: 8px 10px;
 }
